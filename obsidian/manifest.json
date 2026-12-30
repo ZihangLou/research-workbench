@@ -1,0 +1,9 @@
+{
+  "id": "research-workbench",
+  "name": "Research Workbench",
+  "version": "0.5.0",
+  "minAppVersion": "1.7.2",
+  "description": "在同一工作台管理课题、日程、文献和写作，查看本地科研日志、实验规格与证据。",
+  "author": "LZH",
+  "isDesktopOnly": true
+}

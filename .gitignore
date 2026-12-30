@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+output/
+.obsidian/
+.env
+.DS_Store
+research_log/
+research_specs/
+data.json
+*.zip
+*.log
+*.local.*
+*.pem
+*.key
+*.pfx

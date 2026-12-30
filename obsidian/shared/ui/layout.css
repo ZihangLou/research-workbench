@@ -1,0 +1,41 @@
+.hero-title,.hero-inner,.exp-name,.task-main,.measure,.x-list,.panel-title,.realchart,.columns>*{min-width:0}
+.hero-title h1,.exp-key,.exp-name,.task-main,.measure span,.measure small,.plot-title,.fine{overflow-wrap:anywhere}
+.x-row .exp-name,.task-main strong,.event-button strong,.compact .event-button strong{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;white-space:normal}
+.task-main strong{line-height:1.6;font-size:14px;-webkit-line-clamp:1}
+.next .task-main>.excerpt{display:-webkit-box;-webkit-line-clamp:2;line-height:1.5;font-size:12px;white-space:normal;margin-top:2px}
+.next .task-line{min-height:90px;flex:1}
+.next .task-list{flex:1}
+.task-main .row-label{flex-wrap:wrap}
+.next{display:flex;flex-direction:column}
+.soft-line{margin-top:auto}
+.next .task-line:last-child{margin-bottom:8px}
+.realchart .panel-title{flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.realchart .filters{margin:0;min-width:0}
+.realchart select{max-width:100%;width:100%}
+.realchart .fine{margin:4px 0 8px}
+.realchart .marks{margin-bottom:14px}
+.plot-title{font-size:15px}
+.realchart .measure{grid-template-columns:minmax(58px,17%) minmax(48px,1fr) minmax(48px,12%) minmax(54px,19%);font-variant-numeric:tabular-nums;min-height:37px}
+.realchart .measure small{line-height:1.4}
+.signed .scale::before{content:'';position:absolute;left:var(--zero);top:-6px;height:28px;border-left:1px solid var(--mute)}
+.dates-list{max-height:46vh;overflow:auto}
+.follow>div>.panel+.panel{margin-top:18px}
+.detail-meta,.doc-row,.doc-row>.pill,.detail-tabs,.pane-body .group{flex-wrap:wrap;white-space:normal}
+.pane-body .group{max-width:100%}
+.pane-body .group button{white-space:normal;overflow-wrap:anywhere}
+#alerts button{margin:12px 0}
+.follow summary{color:var(--blue);font-size:14px}
+.doc-row .pill{width:auto}
+.row-label{row-gap:4px}
+@media(max-width:585px){
+ .nav-item{font-size:12px}
+ .realchart .panel-title{justify-content:space-between}
+ .realchart .measure{grid-template-columns:minmax(44px,21%) minmax(34px,1fr) minmax(40px,17%) minmax(45px,22%);gap:5px}
+ .realchart .measure strong{font-size:11px}
+ .x-row .exp-key{font-size:11px}
+ .hero-title{flex-wrap:wrap}
+ .stage{white-space:nowrap}
+ .step{min-width:0}
+ .hero-inner h1{font-size:23px}
+ .nav-item .ico{flex-shrink:0}
+}

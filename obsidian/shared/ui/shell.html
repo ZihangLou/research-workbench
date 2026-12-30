@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='9' fill='%23f5c03c' stroke='%23263d5c' stroke-width='2'/%3E%3Cpath d='M8 8h16v6H8zM8 18h6v6H8zM18 18h6v6h-6z' fill='%23263d5c'/%3E%3C/svg%3E">
+<title>%%name%% · 课题工作台</title>
+<style>%%styles%%</style>
+</head>
+<body id="rwb">
+<div class="page">
+<header class="mast">
+<div class="brand"><span class="logo" data-i="work"></span><span class="brand-name">科研工作台</span><span class="crumb" data-i="chev"></span>课题工作台</div>
+<div class="actions">
+<button type="button" class="find" data-do="search" aria-label="搜索课题，快捷键斜杠"><span data-i="search"></span><span>搜索课题</span><kbd>/</kbd></button>
+<button type="button" class="iconbtn" data-do="theme" aria-label="切换主题"></button>
+<button type="button" class="primary" data-do="report"><span data-i="export"></span><span class="wide-label">导出简报</span><span class="narrow-label">简报</span></button>
+</div>
+</header>
+<section class="hero" aria-label="课题概况">
+<div class="art">%%landscape%%</div>
+<div class="hero-inner">
+<div class="overline"><span class="dots"></span>RESEARCH<span class="sep"></span>本地只读快照</div>
+<div class="hero-title"><h1>%%name%%</h1><span class="stage"><i></i>内部资料</span></div>
+<p>%%subtitle%%</p>
+<div class="meta"><span><span data-i="calendar"></span>%%first%%</span><span><span data-i="clock"></span>%%last%%</span><span><span data-i="layers"></span>%%scope%%</span></div>
+</div>
+</section>
+<nav id="menu" aria-label="课题分区"></nav>
+<div id="alerts"></div>
+<main id="main"></main>
+<footer><span><span data-i="database"></span>本地生成 · 含项目原文与证据引用 · 请勿公开分发</span><button data-do="about" class="quiet"><span data-i="info"></span>来源与范围</button></footer>
+</div>
+<dialog id="pane" aria-labelledby="pane-title"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script id="snapshot" type="application/json">%%data%%</script>
+<script>
+(()=>{"use strict";
+%%code%%
+})();
+</script>
+</body></html>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research SPEC · 科研实验规格"
+  short_description: "只读核对实验状态与停止点，按冻结规格验收并在授权范围内归档"
+  default_prompt: "请用 $research-spec 核对课题和授权范围。有日志时用 handoff.py 只读续接，没有日志时按指定的实验号查阅规格和证据。"

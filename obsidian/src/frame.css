@@ -1,0 +1,97 @@
+.rwb-embedded {
+  --gap: 12px;
+  --rd: 12px;
+  --rim: 1px solid var(--rule);
+}
+.rwb-embedded .page {
+  padding: 8px 12px 16px;
+}
+.rwb-embedded .mast {
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+.rwb-embedded .brand {
+  display: none;
+}
+.rwb-embedded .hero {
+  min-height: 0;
+}
+.rwb-embedded .hero-inner {
+  max-width: min(72%, 770px);
+  padding: 13px 17px 14px;
+}
+.rwb-embedded .hero h1 {
+  font-size: clamp(19px, 2.5vw, 26px);
+}
+.rwb-embedded .hero p {
+  max-width: none;
+}
+.rwb-embedded .meta {
+  gap: 4px 12px;
+  margin-top: 7px;
+}
+.rwb-embedded #menu {
+  min-height: 44px;
+  margin-bottom: 12px;
+}
+.rwb-embedded .exp-key,
+.rwb-embedded .exp-name,
+.rwb-embedded .doc-title {
+  overflow-wrap: anywhere;
+}
+.rwb-embedded .report {
+  max-height: calc(100dvh - 24px);
+}
+
+@media (max-width: 1050px) and (min-width: 971px) {
+  .rwb-embedded .columns {
+    grid-template-columns: minmax(0, 1.8fr) minmax(288px, 1fr);
+  }
+  .rwb-embedded .kpi {
+    padding: 10px 11px;
+    gap: 7px;
+  }
+  .rwb-embedded .kpi > .ico {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .rwb-embedded .hero-inner {
+    max-width: 86%;
+  }
+  .rwb-embedded .meta > span:last-child {
+    display: flex;
+  }
+}
+
+@media (max-width: 585px) {
+  .rwb-embedded .page {
+    padding-inline: 8px;
+  }
+  .rwb-embedded .hero-inner {
+    max-width: none;
+    padding-bottom: 57px;
+  }
+  .rwb-embedded .art {
+    height: 50px;
+  }
+  .rwb-embedded .art svg {
+    min-height: 50px;
+  }
+}
+.rwb-embedded .actions{width:100%;gap:8px}
+.rwb-embedded .mast .find{flex:1;justify-content:flex-start;max-width:none;background:var(--paper);height:34px;padding-inline:12px}
+.rwb-embedded .mast .find kbd{margin-left:auto}
+.rwb-embedded .mast .find>span:nth-child(2){display:block}
+.rwb-embedded .mast .find>span:nth-child(2):after{content:"中的实验、日志与证据"}
+.rwb-embedded .mast .iconbtn,.rwb-embedded .mast .primary{height:34px}
+@media(max-width:740px){
+ .rwb-embedded .mast .find>span:nth-child(2):after{content:""}
+ .rwb-embedded .mast .find>span:nth-child(2){font-size:13px}
+ .rwb-embedded .mast .find{gap:6px}
+ .rwb-embedded .hero-inner{max-width:78%}
+}
+@media(max-width:585px){.rwb-embedded .hero-inner{max-width:none}}
+@media(max-width:335px){.rwb-embedded .mast .find>span:nth-child(2){display:none}}
+

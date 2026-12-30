@@ -1,0 +1,10 @@
+/output/
+/dist/
+node_modules/
+.obsidian/
+data.json
+*.zip
+*.log
+.env*
+.DS_Store
+/tests/*-fixture-/

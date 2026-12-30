@@ -1,0 +1,14 @@
+{
+  "name": "research-workbench",
+  "private": true,
+  "author": "LZH",
+  "license": "MIT",
+  "version": "0.5.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node build.cjs && node --test tests/*.test.cjs tests/*.test.ts"
+  }
+}

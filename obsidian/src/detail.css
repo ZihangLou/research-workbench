@@ -1,0 +1,29 @@
+.workspace-leaf-content .view-content.rwp-root{padding:0;display:flex;flex-direction:column;overflow:hidden}
+.rwp-root{container-type:inline-size;background:var(--background-primary)}
+.rwp-root .rwp-toolbar{display:flex;align-items:center;flex:0 0 auto;gap:6px;padding:8px 13px;border-bottom:1px solid var(--background-modifier-border);background:var(--background-primary)}
+.rwp-root .rwp-mark{background:#f6c147;color:#20364f;border:1px solid #20364f;display:grid;place-items:center;border-radius:7px;width:27px;height:27px;flex-shrink:0;margin-right:3px}
+.rwp-root .rwp-picker{font-weight:600;max-width:52%;width:clamp(165px,32cqw,352px);text-overflow:ellipsis;min-width:70px}
+.rwp-root .rwp-status{margin-inline-start:auto;display:flex;align-items:center;gap:7px;font-size:var(--font-ui-smaller);color:var(--text-muted);white-space:nowrap;padding-inline:4px}
+.rwp-root .rwp-dot{border-radius:50%;height:7px;width:7px;background:var(--text-faint);flex:none}
+.rwp-root [data-status=live] .rwp-dot{background:var(--color-green)}
+.rwp-root [data-status=busy] .rwp-dot{background:var(--color-blue)}
+.rwp-root [data-status=warning] .rwp-dot{background:var(--color-orange)}
+.rwp-root .rwp-button{flex-shrink:0;padding:4px}
+.rwp-root .rwp-problem{background:var(--background-secondary);border-left:3px solid var(--color-orange);color:var(--text-normal);font-size:var(--font-ui-small);padding:9px 14px}
+.rwp-root .rwp-stage{flex:1;min-height:0;position:relative;overflow:hidden}
+.rwp-root iframe.rwp-sheet{display:block;position:absolute;inset:0;height:100%;width:100%;border:0;padding:0;margin:0;background:var(--background-primary)}
+.rwp-root iframe.rwp-pending{visibility:hidden;pointer-events:none}
+.rwp-root .rwp-welcome,.rwp-root .rwp-loading{max-width:470px;margin:clamp(24px,11vh,132px) auto 0;padding:24px;color:var(--text-muted);line-height:1.7}
+.rwp-root .rwp-welcome h2{font-size:1.4em;color:var(--text-normal);margin-top:0}
+.rwp-root .rwp-welcome button{margin-top:10px}
+.rwp-root .rwp-toolbar [hidden]{display:none}
+.rwp-root .rwp-stage:has(.rwp-welcome){overflow:auto}
+.rwp-root .rwp-welcome{font-size:var(--font-ui-medium);max-width:520px}
+.rwp-root .rwp-welcome p{margin:0 0 12px;overflow-wrap:anywhere}
+.rwp-root .rwp-welcome .rwp-guide-icon{background:var(--background-secondary);border-radius:12px;width:46px;height:46px;display:grid;place-items:center;margin-bottom:18px;color:var(--text-accent)}
+.rwp-root .rwp-welcome .rwp-guide-icon svg{width:24px;height:24px}
+.rwp-root .rwp-guide-actions{display:flex;gap:8px;flex-wrap:wrap}
+.rwp-editor .setting-item{flex-direction:column;align-items:stretch;gap:8px}
+.rwp-editor .setting-item-control input[type=text]{width:100%}
+@container (max-width:620px){.rwp-root .rwp-toolbar{gap:3px;padding-inline:7px}.rwp-root .rwp-mark{display:none}.rwp-root .rwp-picker{flex:1;max-width:unset;width:0}.rwp-root .rwp-button{padding-inline:3px}}
+@container (max-width:465px){.rwp-root .rwp-status span{display:none}.rwp-root .rwp-status{padding-inline:2px}.rwp-root .rwp-button{--icon-size:15px}}
